@@ -119,6 +119,7 @@ Find misconfigurations **before** runtime — MCP configs, skills, dangerous too
 Evidence for **what the agent did** — required for incident response and compliance.
 
 - [Future AGI](https://github.com/future-agi/future-agi) — Open platform for eval, observability, and improvement loops on LLM/agent apps.
+- [NeoMundi n8n connector](https://github.com/neomundi-io/n8n-nodes-neomundi) — Compares step-level observations across missions so reviewers can locate a change and inspect the underlying records.
 - [OpenLIT](https://github.com/openlit/openlit) — OpenTelemetry-native LLM observability (traces, costs, security-relevant telemetry).
 - [Tracecat](https://github.com/TracecatHQ/tracecat) — *(also listed above)* Case management and automation when agents participate in security ops.
 - [ToolReplay](https://github.com/Matthew0822/ToolReplay) — Hash-chain-sealed tool-call transcripts with deterministic replay and scope-overreach detection — tamper-evident agent audit.
